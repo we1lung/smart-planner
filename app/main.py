@@ -16,7 +16,10 @@ app = FastAPI(title="Smart Task Planner")
 # Разрешаем фронтенду (v0/Lovable/localhost) стучаться к API
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["*"],  # на проде сузить до конкретного домена фронта
+    allow_origins=[
+        "https://smart-planner-fawn.vercel.app",
+        "http://localhost:3000",
+    ],
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
