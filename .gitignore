@@ -1,0 +1,17 @@
+# Python / backend
+venv/
+.env
+__pycache__/
+*.db
+*.pyc
+
+# Frontend (Next.js)
+frontend/node_modules/
+frontend/.next/
+frontend/.env.local
+frontend/.env
+frontend/out/
+
+# Общее
+.DS_Store
+*.log
